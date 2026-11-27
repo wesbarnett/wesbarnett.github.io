@@ -10,7 +10,7 @@ include: [".well-known"]
 minimal_mistakes_skin: "default"
 
 author:
-  name: "James "Wes" Barnett, PhD"
+  name: "James \"Wes\" Barnett, PhD"
   bio: "Machine Learning Engineer · PhD, Engineering · AI/ML · MLOps"
   links:
     - label: "GitHub"
