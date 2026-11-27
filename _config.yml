@@ -19,15 +19,6 @@ author:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://linkedin.com/in/wesbarnett"
-    - label: "Mastodon"
-      icon: "fab fa-fw fa-mastodon"
-      url: "https://fosstodon.org/@barnett"
-    - label: "Pixelfed"
-      icon: "fas fa-fw fa-camera"
-      url: "https://pixelfed.social/barnett"
-    - label: "Keyoxide"
-      icon: "fas fa-fw fa-key"
-      url: "https://keyoxide.org/hkp/F7B28C61944FE30DABEEB0B01070BCC98C18BD66"
 
 footer:
   links:
@@ -37,6 +28,3 @@ footer:
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://linkedin.com/in/wesbarnett"
-    - label: "Mastodon"
-      icon: "fab fa-fw fa-mastodon"
-      url: "https://fosstodon.org/@barnett"
